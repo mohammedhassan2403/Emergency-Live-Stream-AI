@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency Live Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>🚨 Emergency Live Stream Detection</h2>
+
+    <!-- Live Camera Feed -->
+    <video id="video" autoplay muted></video>
+
+    <!-- Recording Controls (IMPORTANT) -->
+    <div style="margin-top: 10px;">
+        <button onclick="startRecording()">▶ Start Recording</button>
+        <button onclick="stopRecording()">⏹ Stop Recording</button>
+    </div>
+
+    <!-- Status -->
+    <div id="status">🎧 Listening for emergency sounds...</div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

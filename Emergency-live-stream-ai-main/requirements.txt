@@ -1,0 +1,9 @@
+tensorflow
+tensorflow-hub
+numpy
+librosa
+sounddevice
+opencv-python
+mediapipe
+fastapi
+uvicorn
